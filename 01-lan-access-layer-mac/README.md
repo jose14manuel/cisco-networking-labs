@@ -4,7 +4,7 @@
 Construir una red de área local (LAN) en estrella utilizando un switch Cisco Catalyst 2960 y cuatro estaciones de trabajo, configurar parámetros básicos de administración en IOS, asignar direccionamiento IPv4 estático y analizar el aprendizaje dinámico de direcciones MAC y el envío de tramas Ethernet.
 
 ## 2. Topología (Network Topology)
-![Topología de red](./topology-diagram.png)
+![Topología de red](./topology-diagram.jpg)
 
 ## 3. Tabla de Direccionamiento y Puertos (Addressing & Port Table)
 
